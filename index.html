@@ -140,6 +140,35 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--accent-bright,var(-
   a{color:#2e7d52}
   *{box-shadow:none!important;text-shadow:none!important;filter:none!important}
 }
+
+/* Correção responsiva 19/12/2026: grade fluida sem corte mobile */
+html,body{max-width:100%;overflow-x:hidden}
+.wrap{width:100%}
+.stats,.grid2,.grid3{min-width:0}
+.stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+.grid2{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
+.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.stat,.card,.mini,.skill,.chip,.btn{min-width:0;max-width:100%}
+.stat strong{font-size:clamp(1.45rem,4.5vw,2.2rem);line-height:1.08;overflow-wrap:break-word;hyphens:auto}
+.stat span,.card p,.mini p,.sub,.lead{overflow-wrap:break-word}
+h1{font-size:clamp(2.6rem,11vw,6.6rem);overflow-wrap:break-word}
+.role{font-size:clamp(1.35rem,5.5vw,2.6rem)}
+@media(max-width:860px){
+ .wrap{padding:0 18px}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .grid2,.grid3{grid-template-columns:minmax(0,1fr)}
+ .stat{padding:20px 18px}
+ .card,.mini{padding:26px 22px}
+ .eyebrow{letter-spacing:.16em}
+}
+@media(max-width:560px){
+ .stats{grid-template-columns:minmax(0,1fr)}
+ .stat strong{font-size:clamp(1.7rem,8vw,2.2rem)}
+ .cta-row .btn{width:100%;justify-content:center;text-align:center}
+ .chips{gap:8px}
+ .chip{font-size:.86rem;padding:8px 13px}
+ .contact-links a{width:100%;text-align:center}
+}
 </style>
 </head>
 <body>
