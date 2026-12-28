@@ -161,6 +161,9 @@ h1{font-size:clamp(2.6rem,11vw,6.6rem);overflow-wrap:break-word}
  .card,.mini{padding:26px 22px}
  .eyebrow{letter-spacing:.16em}
 }
+.expand-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
+.expand-title{font-size:1.5rem;font-weight:900;margin:52px 0 8px}
+@media(max-width:860px){.expand-grid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){
  .stats{grid-template-columns:minmax(0,1fr)}
  .stat strong{font-size:clamp(1.7rem,8vw,2.2rem)}
@@ -241,6 +244,30 @@ h1{font-size:clamp(2.6rem,11vw,6.6rem);overflow-wrap:break-word}
           <div class="cap">Primeiros lugares</div>
           <div class="dots" id="dots"></div>
         </div>
+      </div>
+      <h3 class="expand-title reveal">Desdobramento além do Instagram</h3>
+      <p class="sub reveal">Amostra de como a mesma ideia poderia viver em outros canais, usando só dados confirmados do case: 419 fãs em primeiro lugar, 887 ouvindo em até 24 horas, 834 maratonando dois ou mais episódios no mesmo dia e alcance em 21 países.</p>
+      <div class="expand-grid">
+        <article class="mini reveal">
+          <p class="num">LinkedIn</p>
+          <h3>Autoridade para líderes de produto</h3>
+          <p>Série semanal com um número da retrospectiva por post, card com o dado em destaque e pergunta final para gerar comentário. O episódio 116, o mais compartilhado, entra no comentário fixado.</p>
+        </article>
+        <article class="mini reveal">
+          <p class="num">Newsletter</p>
+          <h3>Canal próprio, sem algoritmo</h3>
+          <p>Edição quinzenal de três minutos com três blocos fixos: o número da quinzena, bastidor de um episódio em cinco linhas e uma pergunta para a comunidade responder.</p>
+        </article>
+        <article class="mini reveal">
+          <p class="num">Patrocinadores</p>
+          <h3>Valor comercial com prova</h3>
+          <p>Mídia kit de uma página com compartilhamentos acima de 99% dos shows, comentários acima de 98%, tempo de escuta acima de 96% e quem comenta ouvindo 5,5 vezes mais.</p>
+        </article>
+        <article class="mini reveal">
+          <p class="num">Rotina recorrente</p>
+          <h3>Presença constante, rotina leve</h3>
+          <p>Segunda no LinkedIn, quarta com Reel curto, quinta com enquete nos stories e sexta com a comunidade em destaque. Revisão mensal mudando uma alavanca por vez.</p>
+        </article>
       </div>
     </div>
   </section>
